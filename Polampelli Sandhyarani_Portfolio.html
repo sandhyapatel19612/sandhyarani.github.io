@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sandhyarani Polampelli — Portfolio</title>
+  <meta name="description" content="Portfolio of Sandhyarani Polampelli — Java, Python, SQL Developer with DSA and project experience." />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#ffffff;--text:#0f1724;--muted:#57606a;--accent:#1e6fd8;--card:#f7f9fb}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Roboto,system-ui, -apple-system, "Segoe UI", Arial;background:var(--bg);color:var(--text);line-height:1.5}
+    .site{max-width:980px;margin:36px auto;padding:28px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .photo{width:72px;height:72px;border-radius:8px;object-fit:cover;border:1px solid rgba(15,23,36,0.06)}
+    h1{margin:0;font-size:22px}
+    .subtitle{color:var(--muted);font-size:14px;margin-top:4px}
+    nav{display:flex;gap:12px}
+    nav a{color:#fff;background:var(--accent);text-decoration:none;padding:8px 14px;border-radius:6px;font-size:14px;font-weight:500;transition:all 0.2s ease}
+    nav a:hover{background:#155ab6;transform:scale(1.05)}
+    /* hero */
+    .hero{display:flex;justify-content:space-between;gap:24px;margin-top:18px;align-items:flex-start}
+    .left{flex:1}
+    .right{width:300px}
+    .card{background:var(--card);border-radius:8px;padding:16px;border:1px solid rgba(15,23,36,0.04)}
+    .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:500}
+    .btn:hover{background:#155ab6;transform:scale(1.05)}
+    .muted{color:var(--muted);font-size:14px}
+    section{margin-top:22px}
+    h2{margin:0 0 12px;font-size:18px;color:var(--text)}
+    ul{margin:8px 0 0;padding-left:18px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{background:#eef6ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-size:13px}
+    .project-list{display:grid;gap:12px}
+    .project{background:#fff;border:1px solid rgba(15,23,36,0.06);padding:14px;border-radius:8px}
+    .project h3{margin:0 0 6px;font-size:16px}
+    .meta{color:var(--muted);font-size:13px}
+    .contact-row{display:flex;flex-direction:column;gap:8px}
+    .small{font-size:13px;color:var(--muted)}
+    footer{margin-top:30px;padding-top:16px;border-top:1px solid rgba(15,23,36,0.04);color:var(--muted);font-size:13px;text-align:center}
+    @media(max-width:880px){.hero{flex-direction:column}.right{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">
+        <div>
+          <h1>Sandhyarani Polampelli</h1>
+          <div class="subtitle">Aspiring Tech Professional • Java • SQL • DSA</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="left">
+        <section id="about">
+          <div class="card">
+            <p class="muted small">PROFILE</p>
+            <h2>About Me</h2>
+            <p>I’m Sandhyarani Polampelli, an aspiring tech professional with a strong foundation in Java, SQL, and DSA. I enjoy exploring different areas of technology and building data-driven and efficient solutions. Skilled in Java, JDBC, and MySQL, I’m passionate about learning, problem-solving, and contributing to impactful tech projects across various domains. </p>
+            <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn" href="https://www.linkedin.com/in/sandhyarani-polampelli/" target="_blank">LinkedIn</a>
+              <a class="btn" href="https://github.com/sandhyarani" target="_blank">GitHub</a>
+              <a class="btn" href="mailto:sandhyapatel19612@gmail.com">Email</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects">
+          <h2>Highlighted Projects</h2>
+          <div class="project-list">
+            <div class="project">
+              <h3>Personal Expense Tracker</h3>
+              <div class="meta">Java application to manage daily expenses with MYSQL integration. Features include adding/viewing expenses, sorting, category summaries, CSV export, and AI-powered spending prediction to alert users if their budget might be exceeded.</div>
+              <p style="margin-top:8px"><strong>Technologies:</strong> Java, JDBC, MySQL, DSA, Model-DAO-Service Architecture.<br><a class="small" href="#">GitHub: Personal-Expenses-Tracker</a></p>
+            </div>
+
+            <div class="project">
+              <h3>Booking System</h3>
+              <div class="meta">Java application to book photographers/videographers for events. Features include  manage bookings, calculate total costs, and store data in MySQL. </div>
+              <p style="margin-top:8px"><strong>Technologies:</strong> Java, JDBC, MySQL, DSA, Model-Utility-DAO-Service Architecture.<br><a class="small" href="#">GitHub: BookingSystem</a></p>
+            </div>
+        </section>
+
+        <section id="education">
+          <h2>Education</h2>
+          <div class="card">
+            <p class="small"><strong>B.Tech — Information Technology</strong> — Vidya Jyothi Institute of Technology (June 2025) | CGPA: 8.77</p>
+            <p class="small"><strong>Diploma — Civil Engineering</strong> — Government Polytechnic, Warangal (June 2021) | CGPA: 8.63</p>
+            <p class="small"><strong>SSC</strong> — Z.P. High School (March 2018) | CGPA: 8.2</p>
+            <p class="small">Note: Gap (July 2021–July 2022) due to ECET preparation.</p>
+          </div>
+        </section>
+
+        <section id="skills">
+          <h2>Technical Skills</h2>
+          <div class="card">
+            <div class="skills">
+              <span class="tag">Java</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JDBC</span>
+              <span class="tag">HTML & CSS</span>
+              <span class="tag">DSA</span>
+              <span class="tag">Database Management Systems</span>
+              <span class="tag">Operating Systems</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="certifications">
+          <h2>Certifications</h2>
+          <div class="card small muted">
+            Java Programming — IIT Bombay / HackerRank<br>
+            Python Programming — IIT Bombay<br>
+            Databases and SQL — IBM<br>
+            Problem Solving and Data Structures — HackerRank
+          </div>
+        </section>
+
+        <section id="strengths">
+          <h2>Professional Strengths</h2>
+          <div class="card small muted">
+            • Coding & DSA Skills<br>
+            • Communication & Teamwork<br>
+            • Project Development & Management<br>
+            • Continuous Learning & Adaptability
+          </div>
+        </section>
+
+        <section id="interests">
+          <h2>Personal Interests</h2>
+          <div class="card small muted">
+            Chess (strategic thinking), Shuttle (focus & agility), Listening to Music (relaxation)
+          </div>
+        </section>
+      </div>
+
+      <aside class="right">
+        <div class="card">
+          <h2>Contact</h2>
+          <div class="contact-row">
+            <div class="small"><strong>Phone:</strong> 8688778730</div>
+            <div class="small"><strong>Email:</strong> <a href="mailto:sandhyapatel19612@gmail.com">sandhyapatel19612@gmail.com</a></div>
+            <div class="small"><strong>Location:</strong> Hyderabad, India</div>
+          </div>
+          <div style="margin-top:14px;display:flex;gap:8px">
+            <a class="btn" href="/mnt/data/Sandhyarani_Resume.pdf" download>Download Resume</a>
+            <a class="btn" href="mailto:sandhyapatel19612@gmail.com">Contact</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h2>Quick Facts</h2>
+          <p class="small"><br>Degree: B.Tech (IT) | Diploma (Civil)</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © 2025 Sandhyarani Polampelli. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
